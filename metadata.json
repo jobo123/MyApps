@@ -1,0 +1,8 @@
+{
+  "name": "Inbox Triage Console",
+  "description": "Modular Python Gmail triage and cleanup pipeline with DuckDB state tracking, PII scrubbing, deterministic rules, Gemini structured classification, and staged dry-run to live rollout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
